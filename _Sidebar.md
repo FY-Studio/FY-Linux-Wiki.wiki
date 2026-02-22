@@ -1,4 +1,4 @@
-- **[主页 | Home](Home)**
+- **[主页](Home)**
 
 - **Arch Linux**
   - [前言](Arch Linux 安装前言)
