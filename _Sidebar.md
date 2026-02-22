@@ -1,5 +1,5 @@
-- **[主页 | Home]**
+- **[主页 | Home](Home)**
 
 - **Arch Linux**
-  - [前言 | Preface](Preface)
-  - [安装 | Install](Install)
+  - [前言 | Preface](Arch Linux - Preface)
+  - [安装 | Install](Install Arch Linux)
