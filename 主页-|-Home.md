@@ -1,6 +1,4 @@
-# Welcome to the FY-Linux wiki!
-
-### 主要发行版家族及其特点
+Welcome to the FY-Linux wiki!
 
 #### 1. **Arch Linux 系**
 - **代表**：Arch Linux, Manjaro, EndeavourOS
