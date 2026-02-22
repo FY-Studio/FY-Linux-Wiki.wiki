@@ -1,4 +1,4 @@
-Welcome to the FY-Linux wiki!
+# Welcome to the FY-Linux wiki!
 
 #### 1. **Arch Linux 系**
 - **代表**：Arch Linux, Manjaro, EndeavourOS
